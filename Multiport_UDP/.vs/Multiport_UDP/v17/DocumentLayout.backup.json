@@ -1,0 +1,204 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ycKwon\\Documents\\GitHub\\MultiPort_UDP_CSharp_Winform-\\Multiport_UDP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1B448FFA-485A-4832-B197-A394AF6DACFB}|UDP_Server\\UDP_Server.csproj|c:\\users\\yckwon\\documents\\github\\multiport_udp_csharp_winform-\\multiport_udp\\udp_server\\clientform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B448FFA-485A-4832-B197-A394AF6DACFB}|UDP_Server\\UDP_Server.csproj|solutionrelative:udp_server\\clientform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B448FFA-485A-4832-B197-A394AF6DACFB}|UDP_Server\\UDP_Server.csproj|c:\\users\\yckwon\\documents\\github\\multiport_udp_csharp_winform-\\multiport_udp\\udp_server\\clientform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1B448FFA-485A-4832-B197-A394AF6DACFB}|UDP_Server\\UDP_Server.csproj|solutionrelative:udp_server\\clientform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B448FFA-485A-4832-B197-A394AF6DACFB}|UDP_Server\\UDP_Server.csproj|c:\\users\\yckwon\\documents\\github\\multiport_udp_csharp_winform-\\multiport_udp\\udp_server\\portdetailform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1B448FFA-485A-4832-B197-A394AF6DACFB}|UDP_Server\\UDP_Server.csproj|solutionrelative:udp_server\\portdetailform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B448FFA-485A-4832-B197-A394AF6DACFB}|UDP_Server\\UDP_Server.csproj|c:\\users\\yckwon\\documents\\github\\multiport_udp_csharp_winform-\\multiport_udp\\udp_server\\portdetailform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B448FFA-485A-4832-B197-A394AF6DACFB}|UDP_Server\\UDP_Server.csproj|solutionrelative:udp_server\\portdetailform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B448FFA-485A-4832-B197-A394AF6DACFB}|UDP_Server\\UDP_Server.csproj|c:\\users\\yckwon\\documents\\github\\multiport_udp_csharp_winform-\\multiport_udp\\udp_server\\portdetailform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B448FFA-485A-4832-B197-A394AF6DACFB}|UDP_Server\\UDP_Server.csproj|solutionrelative:udp_server\\portdetailform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B448FFA-485A-4832-B197-A394AF6DACFB}|UDP_Server\\UDP_Server.csproj|c:\\users\\yckwon\\documents\\github\\multiport_udp_csharp_winform-\\multiport_udp\\udp_server\\serverform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B448FFA-485A-4832-B197-A394AF6DACFB}|UDP_Server\\UDP_Server.csproj|solutionrelative:udp_server\\serverform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B448FFA-485A-4832-B197-A394AF6DACFB}|UDP_Server\\UDP_Server.csproj|c:\\users\\yckwon\\documents\\github\\multiport_udp_csharp_winform-\\multiport_udp\\udp_server\\serverform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1B448FFA-485A-4832-B197-A394AF6DACFB}|UDP_Server\\UDP_Server.csproj|solutionrelative:udp_server\\serverform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B448FFA-485A-4832-B197-A394AF6DACFB}|UDP_Server\\UDP_Server.csproj|c:\\users\\yckwon\\documents\\github\\multiport_udp_csharp_winform-\\multiport_udp\\udp_server\\serverform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B448FFA-485A-4832-B197-A394AF6DACFB}|UDP_Server\\UDP_Server.csproj|solutionrelative:udp_server\\serverform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B448FFA-485A-4832-B197-A394AF6DACFB}|UDP_Server\\UDP_Server.csproj|c:\\users\\yckwon\\documents\\github\\multiport_udp_csharp_winform-\\multiport_udp\\udp_server\\datamanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B448FFA-485A-4832-B197-A394AF6DACFB}|UDP_Server\\UDP_Server.csproj|solutionrelative:udp_server\\datamanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B448FFA-485A-4832-B197-A394AF6DACFB}|UDP_Server\\UDP_Server.csproj|c:\\users\\yckwon\\documents\\github\\multiport_udp_csharp_winform-\\multiport_udp\\udp_server\\clientform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B448FFA-485A-4832-B197-A394AF6DACFB}|UDP_Server\\UDP_Server.csproj|solutionrelative:udp_server\\clientform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B448FFA-485A-4832-B197-A394AF6DACFB}|UDP_Server\\UDP_Server.csproj|c:\\users\\yckwon\\documents\\github\\multiport_udp_csharp_winform-\\multiport_udp\\udp_server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B448FFA-485A-4832-B197-A394AF6DACFB}|UDP_Server\\UDP_Server.csproj|solutionrelative:udp_server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PortDetailForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\ycKwon\\Documents\\GitHub\\MultiPort_UDP_CSharp_Winform-\\Multiport_UDP\\UDP_Server\\PortDetailForm.Designer.cs",
+              "RelativeDocumentMoniker": "UDP_Server\\PortDetailForm.Designer.cs",
+              "ToolTip": "C:\\Users\\ycKwon\\Documents\\GitHub\\MultiPort_UDP_CSharp_Winform-\\Multiport_UDP\\UDP_Server\\PortDetailForm.Designer.cs",
+              "RelativeToolTip": "UDP_Server\\PortDetailForm.Designer.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAcwDkAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T12:03:09.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PortDetailForm.cs",
+              "DocumentMoniker": "C:\\Users\\ycKwon\\Documents\\GitHub\\MultiPort_UDP_CSharp_Winform-\\Multiport_UDP\\UDP_Server\\PortDetailForm.cs",
+              "RelativeDocumentMoniker": "UDP_Server\\PortDetailForm.cs",
+              "ToolTip": "C:\\Users\\ycKwon\\Documents\\GitHub\\MultiPort_UDP_CSharp_Winform-\\Multiport_UDP\\UDP_Server\\PortDetailForm.cs",
+              "RelativeToolTip": "UDP_Server\\PortDetailForm.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAIwFgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T12:03:04.899Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PortDetailForm.cs [\uB514\uC790\uC778]",
+              "DocumentMoniker": "C:\\Users\\ycKwon\\Documents\\GitHub\\MultiPort_UDP_CSharp_Winform-\\Multiport_UDP\\UDP_Server\\PortDetailForm.cs",
+              "RelativeDocumentMoniker": "UDP_Server\\PortDetailForm.cs",
+              "ToolTip": "C:\\Users\\ycKwon\\Documents\\GitHub\\MultiPort_UDP_CSharp_Winform-\\Multiport_UDP\\UDP_Server\\PortDetailForm.cs [\uB514\uC790\uC778]",
+              "RelativeToolTip": "UDP_Server\\PortDetailForm.cs [\uB514\uC790\uC778]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T12:02:55.111Z",
+              "EditorCaption": " [\uB514\uC790\uC778]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ycKwon\\Documents\\GitHub\\MultiPort_UDP_CSharp_Winform-\\Multiport_UDP\\UDP_Server\\Program.cs",
+              "RelativeDocumentMoniker": "UDP_Server\\Program.cs",
+              "ToolTip": "C:\\Users\\ycKwon\\Documents\\GitHub\\MultiPort_UDP_CSharp_Winform-\\Multiport_UDP\\UDP_Server\\Program.cs",
+              "RelativeToolTip": "UDP_Server\\Program.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA5wBgAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T11:17:38.969Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ServerForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\ycKwon\\Documents\\GitHub\\MultiPort_UDP_CSharp_Winform-\\Multiport_UDP\\UDP_Server\\ServerForm.Designer.cs",
+              "RelativeDocumentMoniker": "UDP_Server\\ServerForm.Designer.cs",
+              "ToolTip": "C:\\Users\\ycKwon\\Documents\\GitHub\\MultiPort_UDP_CSharp_Winform-\\Multiport_UDP\\UDP_Server\\ServerForm.Designer.cs",
+              "RelativeToolTip": "UDP_Server\\ServerForm.Designer.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAcwDAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T10:47:10.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ServerForm.cs",
+              "DocumentMoniker": "C:\\Users\\ycKwon\\Documents\\GitHub\\MultiPort_UDP_CSharp_Winform-\\Multiport_UDP\\UDP_Server\\ServerForm.cs",
+              "RelativeDocumentMoniker": "UDP_Server\\ServerForm.cs",
+              "ToolTip": "C:\\Users\\ycKwon\\Documents\\GitHub\\MultiPort_UDP_CSharp_Winform-\\Multiport_UDP\\UDP_Server\\ServerForm.cs",
+              "RelativeToolTip": "UDP_Server\\ServerForm.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAA2wH8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T10:46:57.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ServerForm.cs [\uB514\uC790\uC778]",
+              "DocumentMoniker": "C:\\Users\\ycKwon\\Documents\\GitHub\\MultiPort_UDP_CSharp_Winform-\\Multiport_UDP\\UDP_Server\\ServerForm.cs",
+              "RelativeDocumentMoniker": "UDP_Server\\ServerForm.cs",
+              "ToolTip": "C:\\Users\\ycKwon\\Documents\\GitHub\\MultiPort_UDP_CSharp_Winform-\\Multiport_UDP\\UDP_Server\\ServerForm.cs [\uB514\uC790\uC778]",
+              "RelativeToolTip": "UDP_Server\\ServerForm.cs [\uB514\uC790\uC778]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T10:46:55.556Z",
+              "EditorCaption": " [\uB514\uC790\uC778]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DataManager.cs",
+              "DocumentMoniker": "C:\\Users\\ycKwon\\Documents\\GitHub\\MultiPort_UDP_CSharp_Winform-\\Multiport_UDP\\UDP_Server\\DataManager.cs",
+              "RelativeDocumentMoniker": "UDP_Server\\DataManager.cs",
+              "ToolTip": "C:\\Users\\ycKwon\\Documents\\GitHub\\MultiPort_UDP_CSharp_Winform-\\Multiport_UDP\\UDP_Server\\DataManager.cs",
+              "RelativeToolTip": "UDP_Server\\DataManager.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAYwDQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T10:46:00.457Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ClientForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\ycKwon\\Documents\\GitHub\\MultiPort_UDP_CSharp_Winform-\\Multiport_UDP\\UDP_Server\\ClientForm.Designer.cs",
+              "RelativeDocumentMoniker": "UDP_Server\\ClientForm.Designer.cs",
+              "ToolTip": "C:\\Users\\ycKwon\\Documents\\GitHub\\MultiPort_UDP_CSharp_Winform-\\Multiport_UDP\\UDP_Server\\ClientForm.Designer.cs",
+              "RelativeToolTip": "UDP_Server\\ClientForm.Designer.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAYwD0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T10:42:06.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClientForm.cs",
+              "DocumentMoniker": "C:\\Users\\ycKwon\\Documents\\GitHub\\MultiPort_UDP_CSharp_Winform-\\Multiport_UDP\\UDP_Server\\ClientForm.cs",
+              "RelativeDocumentMoniker": "UDP_Server\\ClientForm.cs",
+              "ToolTip": "C:\\Users\\ycKwon\\Documents\\GitHub\\MultiPort_UDP_CSharp_Winform-\\Multiport_UDP\\UDP_Server\\ClientForm.cs",
+              "RelativeToolTip": "UDP_Server\\ClientForm.cs",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAAAI8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T10:41:55.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClientForm.cs [\uB514\uC790\uC778]",
+              "DocumentMoniker": "C:\\Users\\ycKwon\\Documents\\GitHub\\MultiPort_UDP_CSharp_Winform-\\Multiport_UDP\\UDP_Server\\ClientForm.cs",
+              "RelativeDocumentMoniker": "UDP_Server\\ClientForm.cs",
+              "ToolTip": "C:\\Users\\ycKwon\\Documents\\GitHub\\MultiPort_UDP_CSharp_Winform-\\Multiport_UDP\\UDP_Server\\ClientForm.cs [\uB514\uC790\uC778]",
+              "RelativeToolTip": "UDP_Server\\ClientForm.cs [\uB514\uC790\uC778]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T10:40:46.062Z",
+              "EditorCaption": " [\uB514\uC790\uC778]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

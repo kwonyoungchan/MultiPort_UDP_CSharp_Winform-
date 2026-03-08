@@ -1,0 +1,13 @@
+C:\Users\ycKwon\Documents\GitHub\MultiPort_UDP_CSharp_Winform-\Multiport_UDP\UDP_Server\obj\x64\Debug\UDP_Server.csproj.AssemblyReference.cache
+C:\Users\ycKwon\Documents\GitHub\MultiPort_UDP_CSharp_Winform-\Multiport_UDP\UDP_Server\obj\x64\Debug\UDP_Server.Properties.Resources.resources
+C:\Users\ycKwon\Documents\GitHub\MultiPort_UDP_CSharp_Winform-\Multiport_UDP\UDP_Server\obj\x64\Debug\UDP_Server.csproj.GenerateResource.cache
+C:\Users\ycKwon\Documents\GitHub\MultiPort_UDP_CSharp_Winform-\Multiport_UDP\UDP_Server\obj\x64\Debug\UDP_Server.csproj.CoreCompileInputs.cache
+C:\Users\ycKwon\Documents\GitHub\MultiPort_UDP_CSharp_Winform-\Multiport_UDP\UDP_Server\bin\x64\Debug\UDP_Server.exe.config
+C:\Users\ycKwon\Documents\GitHub\MultiPort_UDP_CSharp_Winform-\Multiport_UDP\UDP_Server\bin\x64\Debug\UDP_Server.exe
+C:\Users\ycKwon\Documents\GitHub\MultiPort_UDP_CSharp_Winform-\Multiport_UDP\UDP_Server\bin\x64\Debug\UDP_Server.pdb
+C:\Users\ycKwon\Documents\GitHub\MultiPort_UDP_CSharp_Winform-\Multiport_UDP\UDP_Server\obj\x64\Debug\UDP_Server.exe
+C:\Users\ycKwon\Documents\GitHub\MultiPort_UDP_CSharp_Winform-\Multiport_UDP\UDP_Server\obj\x64\Debug\UDP_Server.pdb
+C:\Users\ycKwon\Documents\GitHub\MultiPort_UDP_CSharp_Winform-\Multiport_UDP\UDP_Server\obj\x64\Debug\UDP_Server.exe.config
+C:\Users\ycKwon\Documents\GitHub\MultiPort_UDP_CSharp_Winform-\Multiport_UDP\UDP_Server\obj\x64\Debug\UdpTestApp.ServerForm.resources
+C:\Users\ycKwon\Documents\GitHub\MultiPort_UDP_CSharp_Winform-\Multiport_UDP\UDP_Server\obj\x64\Debug\UdpTestApp.PortDetailForm.resources
+C:\Users\ycKwon\Documents\GitHub\MultiPort_UDP_CSharp_Winform-\Multiport_UDP\UDP_Server\obj\x64\Debug\UdpTestApp.ClientForm.resources
